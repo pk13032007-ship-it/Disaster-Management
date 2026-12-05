@@ -1,0 +1,6 @@
+{
+  "name": "NER Landslide Early Warning System",
+  "description": "AI-Based Early Warning and Landslide Risk Monitoring System in North Eastern Region (NER), India covering all eight northeastern states with live meteorological feeds, interactive geospatial mapping, AI risk assessment, and automated warning alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
